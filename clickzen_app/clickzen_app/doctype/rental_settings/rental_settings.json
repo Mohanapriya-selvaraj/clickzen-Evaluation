@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-12 10:24:48.157944",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "rental_warehouse",
+  "rental_price_list",
+  "minimum_rental_days",
+  "grace_period_days",
+  "overdue_charge_type",
+  "overdue_charge",
+  "default_security_deposit",
+  "rental_collection_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "rental_warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Rental Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rental_price_list",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Rental Price List",
+   "options": "Price List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_rental_days",
+   "fieldtype": "Int",
+   "label": "Minimum Rental Days"
+  },
+  {
+   "fieldname": "grace_period_days",
+   "fieldtype": "Int",
+   "label": "Grace Period (Days)"
+  },
+  {
+   "default": "Per Day",
+   "fieldname": "overdue_charge_type",
+   "fieldtype": "Select",
+   "label": "Overdue Charge Type",
+   "options": "Fixed\nPer Day"
+  },
+  {
+   "fieldname": "overdue_charge",
+   "fieldtype": "Currency",
+   "label": "Overdue Charge"
+  },
+  {
+   "fieldname": "default_security_deposit",
+   "fieldtype": "Currency",
+   "label": "Default Security Deposit"
+  },
+  {
+   "fieldname": "rental_collection_account",
+   "fieldtype": "Link",
+   "label": "Rental Collection Account",
+   "options": "Account"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-12 10:40:54.205527",
+ "modified_by": "Administrator",
+ "module": "Clickzen App",
+ "name": "Rental Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
