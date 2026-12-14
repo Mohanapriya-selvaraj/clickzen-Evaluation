@@ -19,8 +19,7 @@ def daily_rental_job():
                 subject="Rental Return Reminder",
                 message=f"""
                 Dear {b.customer},
-                Your booking is due for return on {b.end_date}.
-                Please return the equipment on time to avoid overdue charges.
+                Your booking is due for return on {b.end_date}.please return the equipment on time to avoid overdue charges.
                 Thank you,
                 ClickZen Rental Team
                 """
